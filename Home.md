@@ -1,7 +1,5 @@
-No, the response I provided earlier is not a complete GitHub wiki page. It's just the content for one section of the wiki page. Here's the complete wiki page content:
 
-```
-# Automated Tests (BE & FE) for an E-Commerce Site
+## Automated Tests (BE & FE) for an E-Commerce Site
 
 ## Overview
 
@@ -73,6 +71,6 @@ Follow these steps to set up the framework and execute the tests:
 **Note:** Modify the commands as needed based on your operating system and specific requirements.
 
 Please feel free to customize the instructions and content as necessary, adding any additional information or clarifications specific to your project.
-```
 
-This content can be added as a wiki page on GitHub by creating a new page and pasting the content into it.
+
+
