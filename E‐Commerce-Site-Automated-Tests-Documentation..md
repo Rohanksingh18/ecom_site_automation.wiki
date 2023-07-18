@@ -1,76 +1,47 @@
+# Automated Tests Wiki for E-Commerce Site
 
-## Automated Tests (BE & FE) for an E-Commerce Site
+Welcome to the Automated Tests Wiki for the E-Commerce Site project! This wiki serves as a central repository for documentation, project information, and collaboration related to the automated testing of an E-Commerce Site.
 
-## Overview
+## Table of Contents
 
-Welcome to the Automated Tests (BE & FE) for an E-Commerce Site wiki page! This wiki serves as a comprehensive guide to setting up and running automated tests for a Demo E-Commerce Site using Python and the Pytest framework. The tests are designed to ensure the functionality and quality of the E-Commerce site created with WordPress, WooCommerce, and the StoreFront theme.
+1. [Project Overview](#project-overview)
+2. [Roadmap](#roadmap)
+3. [Current Status](#current-status)
+4. [Installation Guide](#installation-guide)
+5. [Usage](#usage)
+6. [Contributing](#contributing)
+7. [Resources](#resources)
 
-## Description
+## Project Overview
 
-This repository contains automated tests implemented in Python using the Pytest framework. The tests are specifically developed to validate the behavior and functionality of a Demo E-Commerce Site. The E-Commerce site is built using WordPress, WooCommerce, and the StoreFront theme. The tests are executed on the URL http://localhost:8888/EcomSite.
+The Automated Tests for E-Commerce Site project focuses on automating the testing process for an E-Commerce Site. The tests are implemented using Python and the Pytest framework. The E-Commerce Site is built with WordPress, WooCommerce, and the StoreFront theme. This section provides an overview of the project, including its purpose and objectives.
 
-## Prerequisites
+## Roadmap
 
-To successfully run the tests, make sure the following prerequisites are met:
+The roadmap outlines the planned progression of the project. It includes major milestones, deliverables, and timelines. This section helps stakeholders understand the development stages and expected progress of the project.
 
-- The E-Commerce site is up and running.
-- The site is created using WordPress and WooCommerce.
-- The site is utilizing the "StoreFront" theme.
+## Current Status
 
-## Framework Setup and Test Execution
+The current status section provides updates on the progress of the project. It includes information on completed milestones, ongoing tasks, and any other pertinent updates. Regular updates in this section keep stakeholders informed about the project's status.
 
-Follow these steps to set up the framework and execute the tests:
+## Installation Guide
 
-1. Clone the code from the public Git repository. The repository link is:
+The installation guide provides step-by-step instructions for setting up and configuring the framework required for running the automated tests. It includes prerequisites, dependencies, and specific configurations. Follow the instructions carefully to ensure a successful setup.
 
-   [https://github.com/Rohanksingh18/ecom_site_automation.git](https://github.com/Rohanksingh18/ecom_site_automation.git)
+## Usage
 
-2. Navigate to the cloned directory:
+The usage section provides detailed instructions on how to use the automated testing framework. It covers executing the tests, interpreting the test results, and handling common scenarios. This section helps users effectively utilize the automated tests for the E-Commerce Site.
 
-   ```shell
-   cd ecom_test
-   ```
+## Contributing
 
-3. Create a virtual environment and install the required packages:
+Contributors are welcome to contribute to the project. This section provides guidelines and instructions for contributing, reporting issues, and submitting feature requests. It also specifies the coding style, branch management, and code review processes to ensure smooth collaboration.
 
-   - Create a virtual environment:
-     - Mac/Linux: `python3 -m venv ecom_venv`
-     - Windows: `python -m venv ecom_venv`
+## Resources
 
-   - Activate the created virtual environment:
-     - Mac/Linux: `$ source ecom_venv/bin/activate`
-     - Windows: `python ecom_venv\Scripts\activate.bat`
+The resources section contains a collection of helpful resources related to the project. It includes links to relevant documentation, tutorials, external libraries or frameworks, and other references that aid in understanding and working on the automated tests for the E-Commerce Site.
 
-   - Install the required packages in the activated virtual environment:
-     - Command: `python3 -m pip install -r requirements.txt`
+Feel free to update and expand the wiki pages to provide comprehensive documentation and project information. Collaboration is encouraged, so please contribute and help improve the wiki for the benefit of all project stakeholders.
 
-4. Set the environment variables:
-
-   - The framework relies on environment variables to run successfully. Create a file to store the necessary variables.
-
-   - For Mac/Linux systems:
-     - Update the `variables.sh` file with the required variables.
-     - Execute the file to set the variables:
-       - Command: `source variables.sh`
-
-   - For Windows systems:
-     - Create a batch (`enev.bat`) file to define and set the variables.
-     - Run the batch file to set the variables:
-       - Command: `C:\..\enev.bat`
-
-5. Run the Tests:
-
-   - To execute all tests, including both Front-end (FE) and Back-end (BE), navigate to the `ecom_test` directory and run the following command:
-     - Mac/Linux: `python3 -m pytest tests`
-     - Windows: `python -m pytest tests`
-
-   - To run a specific test by its test ID, use the following command:
-     - Mac/Linux: `python3 -m pytest -m tcid1`
-     - Windows: `python -m pytest -m tcid1`
-
-**Note:** Modify the commands as needed based on your operating system and specific requirements.
-
-Please feel free to customize the instructions and content as necessary, adding any additional information or clarifications specific to your project.
-
+Happy documenting and collaborating!
 
 
