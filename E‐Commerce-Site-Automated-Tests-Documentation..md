@@ -1,3 +1,5 @@
+Welcome to the ecom_site_automation wiki!
+
 
 # Automated Tests Wiki for E-Commerce Site
 
