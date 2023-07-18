@@ -1,3 +1,5 @@
+I apologize for the confusion. Here's the GitHub Wiki for your project:
+
 # Automated Tests Wiki for E-Commerce Site
 
 Welcome to the Automated Tests Wiki for the E-Commerce Site project! This wiki serves as a central repository for documentation, project information, and collaboration related to the automated testing of an E-Commerce Site.
@@ -44,4 +46,4 @@ Feel free to update and expand the wiki pages to provide comprehensive documenta
 
 Happy documenting and collaborating!
 
-
+**Note:** Import relevant information from your README.md file to the respective sections in the GitHub Wiki to provide detailed instructions and information specific to your project.
